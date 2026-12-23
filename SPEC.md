@@ -1,5 +1,7 @@
 # orchestration-bench specification, version 0.1
 
+Licence of this document: CC BY 4.0 (the file `LICENSE-SPEC`). Credit it as "orchestration-bench specification, version 0.1".
+
 This document is the standard. The code in `orchbench/` is its reference runner. Where the two differ, this document wins and the code has a bug.
 
 ## 1. What is scored

@@ -62,3 +62,8 @@ Two adapters ship with the test:
 - Part 1 reads records the product wrote itself. It shows behaviour over many real runs and is not proof. Part 2 is the proof.
 - Version 0.1 does not measure the agent's quality, cost for each task, many runs at once, network limits or the product's screens.
 - The walls, limits and weights of version 0.1 are the authors' judgement. Open an issue to change one. A result always names the spec version it was scored with.
+
+## Licence
+
+- The code and the results are under [Apache-2.0](LICENSE).
+- The standard, [SPEC.md](SPEC.md), is under [CC BY 4.0](LICENSE-SPEC): quote it, reuse it and build on it, with credit to orchestration-bench.
