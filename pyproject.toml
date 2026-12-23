@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orchestration-bench"
+version = "0.1.0"
+description = "A test that scores an agent orchestration layer: walls with a level, and a 0 to 100 number from measured lines."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+orchbench = "orchbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["orchbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,97 @@
+{
+ "spec": "0.1",
+ "product": "awesome-agent-dashboard",
+ "since": "2026-11-23",
+ "taken_at": "2026-12-23T08:16:06.988014+00:00",
+ "runs_read": 2699,
+ "lines": {
+  "R1_run_ends": {
+   "passed": 2582,
+   "total": 2582,
+   "ratio": 1.0,
+   "still_open_not_judged": 1,
+   "never_ended": []
+  },
+  "R2_error_text": {
+   "passed": 17,
+   "total": 17,
+   "ratio": 1.0
+  },
+  "R3_stop": {
+   "passed": 116,
+   "total": 116,
+   "ratio": 1.0,
+   "stops_with_no_known_target": 11,
+   "target_had_already_ended": 1,
+   "stop_to_end": {
+    "n": 115,
+    "median_s": 5.78,
+    "p90_s": 16.91
+   }
+  },
+  "R4_runs_kept": {
+   "passed": 2573,
+   "total": 2582,
+   "ratio": 0.9965143299767621,
+   "lost": 9
+  },
+  "R5_start_wait": {
+   "n": 204,
+   "median_s": 4.64,
+   "p90_s": 10.16
+  },
+  "R6_message_wait": {
+   "n": 2104,
+   "median_s": 2.0,
+   "p90_s": 9.32
+  },
+  "R7_answer_reaches_run": {
+   "passed": 1294,
+   "total": 1297,
+   "ratio": 0.9976869699306091,
+   "asked": 1351
+  },
+  "R8_telemetry": {
+   "fields": {
+    "conversation_id": {
+     "passed": 2391,
+     "total": 2391,
+     "ratio": 1.0
+    },
+    "model": {
+     "passed": 2391,
+     "total": 2391,
+     "ratio": 1.0
+    },
+    "cost_usd": {
+     "passed": 2381,
+     "total": 2391,
+     "ratio": 0.9958176495190297
+    },
+    "input_tokens": {
+     "passed": 2382,
+     "total": 2391,
+     "ratio": 0.9962358845671268
+    },
+    "output_tokens": {
+     "passed": 2382,
+     "total": 2391,
+     "ratio": 0.9962358845671268
+    },
+    "first_chunk_ms": {
+     "passed": 16,
+     "total": 2391,
+     "ratio": 0.006691760769552488
+    },
+    "tool_calls": {
+     "passed": 2382,
+     "total": 2391,
+     "ratio": 0.9962358845671268
+    }
+   },
+   "total": 2391,
+   "ratio": 0.855888151998566,
+   "lowest_field_ratio": 0.006691760769552488
+  }
+ }
+}

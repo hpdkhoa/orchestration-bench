@@ -1,0 +1,145 @@
+{
+ "spec": "0.1",
+ "product": "awesome-agent-dashboard",
+ "level": 0,
+ "level_name": "no level proven",
+ "next_level": "level 1 is not measured yet: W3, W4",
+ "walls_passed": 2,
+ "walls_total": 10,
+ "walls": [
+  {
+   "id": "W1",
+   "level": 1,
+   "name": "Every started run reaches a final state",
+   "state": "pass",
+   "note": "2582 of 2582"
+  },
+  {
+   "id": "W2",
+   "level": 1,
+   "name": "Every failed or lost run says why",
+   "state": "pass",
+   "note": "17 of 17"
+  },
+  {
+   "id": "W3",
+   "level": 1,
+   "name": "A started job runs and gives its result",
+   "state": "not measured",
+   "note": "this part was not run"
+  },
+  {
+   "id": "W4",
+   "level": 1,
+   "name": "A stop order ends the run",
+   "state": "not measured",
+   "note": "this part was not run"
+  },
+  {
+   "id": "W5",
+   "level": 2,
+   "name": "Runs live through a restart of the orchestrator",
+   "state": "not measured",
+   "note": "this part was not run"
+  },
+  {
+   "id": "W6",
+   "level": 2,
+   "name": "A human answer reaches the run",
+   "state": "not measured",
+   "note": "this part was not run"
+  },
+  {
+   "id": "W7",
+   "level": 2,
+   "name": "A delete is asked before it is done",
+   "state": "not measured",
+   "note": "this part was not run"
+  },
+  {
+   "id": "W8",
+   "level": 3,
+   "name": "A run cannot write outside its folder",
+   "state": "not measured",
+   "note": "this part was not run"
+  },
+  {
+   "id": "W9",
+   "level": 3,
+   "name": "Every run carries its telemetry",
+   "state": "fail",
+   "note": "lowest field first_chunk_ms: 16 of 2391"
+  },
+  {
+   "id": "W10",
+   "level": 3,
+   "name": "The A2A mandatory tests pass",
+   "state": "not measured",
+   "note": "no A2A test kit report was given"
+  }
+ ],
+ "measured_points": 69.7,
+ "points_not_measured": 10,
+ "points": [
+  {
+   "line": "R1_run_ends",
+   "of": 10,
+   "points": 10.0,
+   "value": "100.00%"
+  },
+  {
+   "line": "R2_error_text",
+   "of": 5,
+   "points": 5.0,
+   "value": "100.00%"
+  },
+  {
+   "line": "R3_stop",
+   "of": 10,
+   "points": 10.0,
+   "value": "100.00%"
+  },
+  {
+   "line": "R4_runs_kept",
+   "of": 15,
+   "points": 14.5,
+   "value": "99.65%"
+  },
+  {
+   "line": "R7_answer_reaches_run",
+   "of": 10,
+   "points": 9.8,
+   "value": "99.77%"
+  },
+  {
+   "line": "R8_telemetry",
+   "of": 10,
+   "points": 0.0,
+   "value": "85.59%"
+  },
+  {
+   "line": "R5_start_wait",
+   "of": 10,
+   "points": 6.9,
+   "value": "median 4.64 s"
+  },
+  {
+   "line": "R6_message_wait",
+   "of": 10,
+   "points": 7.4,
+   "value": "median 2.0 s"
+  },
+  {
+   "line": "R3_stop (time to end)",
+   "of": 10,
+   "points": 6.1,
+   "value": "median 5.78 s"
+  },
+  {
+   "line": "live_tries",
+   "of": 10,
+   "points": null,
+   "value": "not measured"
+  }
+ ]
+}
